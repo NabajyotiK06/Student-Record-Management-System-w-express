@@ -1,0 +1,14 @@
+[
+  {
+    "id": "1",
+    "name": "Amit Kumar",
+    "email": "amit@gmail.com",
+    "course": "BCA"
+  },
+  {
+    "id": "2",
+    "name": "Nav",
+    "email": "nav@gmail.com",
+    "course": "B.Tech"
+  }
+]
